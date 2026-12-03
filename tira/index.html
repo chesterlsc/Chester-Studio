@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TIRA — Auto-reload slingshot · 15 shots, one pull · Free shipping PH</title>
+<meta name="description" content="Auto-reload slingshot. Load 15, fire 14 in a row. Free shipping nationwide, cash on delivery, 5–10 days. Only 10 units in Batch 01.">
+<meta name="theme-color" content="#0B0C0E">
+<meta property="og:title" content="TIRA — 15 shots. One pull.">
+<meta property="og:description" content="Auto-reload slingshot. Free shipping nationwide. Cash on delivery.">
+<meta property="og:image" content="media/kit-duo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="media/tira-body.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Promo marquee -->
+<div class="promo" aria-label="Free shipping nationwide, cash on delivery, 5 to 10 days">
+  <div class="promo__track" aria-hidden="true">
+    <span>FREE SHIPPING</span><i></i><span>CASH ON DELIVERY</span><i></i><span>5–10 DAYS</span><i></i><span>LUZON · VISAYAS · MINDANAO</span><i></i>
+    <span>FREE SHIPPING</span><i></i><span>CASH ON DELIVERY</span><i></i><span>5–10 DAYS</span><i></i><span>LUZON · VISAYAS · MINDANAO</span><i></i>
+    <span>FREE SHIPPING</span><i></i><span>CASH ON DELIVERY</span><i></i><span>5–10 DAYS</span><i></i><span>LUZON · VISAYAS · MINDANAO</span><i></i>
+    <span>FREE SHIPPING</span><i></i><span>CASH ON DELIVERY</span><i></i><span>5–10 DAYS</span><i></i><span>LUZON · VISAYAS · MINDANAO</span><i></i>
+  </div>
+</div>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="TIRA home">
+    <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M9 4l7 12 7-12" stroke="var(--accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 16v12" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>
+    <span>TIRA</span>
+  </a>
+  <nav class="nav__links" aria-label="Main">
+    <a href="#how">How it fires</a>
+    <a href="#kits">Kits</a>
+    <a href="#ship">Delivery</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav__actions">
+    <a class="icon-btn" id="chatLink" href="#" aria-label="Chat with us on Messenger">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>
+    </a>
+    <button class="btn btn--sm" type="button" data-open-checkout>Order</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg" aria-hidden="true"><img src="media/steel-balls.jpg" alt="" width="1600" height="1067"></div>
+    <div class="hero__inner">
+      <div class="hero__copy">
+        <p class="eyebrow reveal">AUTO-RELOAD SLINGSHOT</p>
+        <h1 class="hero__title"><span class="word">15</span> <span class="word">shots.</span><br><span class="word word--accent">One</span> <span class="word word--accent">pull.</span></h1>
+        <p class="hero__sub reveal">Load once. Fire 14 in a row.</p>
+        <ul class="chips reveal" aria-label="Perks">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h11v9H3zM14 9h4l3 3v3h-7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg>Free shipping</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg><span class="hide-sm">Cash on delivery</span><span class="show-sm">COD</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>5–10 days</li>
+        </ul>
+        <div class="hero__cta reveal">
+          <a class="btn btn--lg btn--shine" href="#kits">Choose your kit <span class="btn__sub">from <b data-from-price>₱1,299</b></span></a>
+        </div>
+        <div class="stock reveal" aria-label="Stock">
+          <div class="stock__row"><span>BATCH 01</span><span><b data-stock-left>10</b> / <span data-stock-total>10</span> LEFT</span></div>
+          <div class="stock__bar"><i data-stock-bar></i></div>
+        </div>
+      </div>
+
+      <div class="stage" aria-label="Product: auto-reload slingshot firing 14 shots">
+        <div class="stage__glow" aria-hidden="true"></div>
+        <svg class="stage__target" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="31"/><circle cx="50" cy="50" r="16"/><circle cx="50" cy="50" r="5" class="dot"/></svg>
+        <div class="stage__shots" aria-hidden="true"></div>
+        <img class="stage__product" src="media/tira-body.png" alt="TIRA auto-reload slingshot, grey metal frame with spring magazine" width="405" height="966">
+        <div class="stage__count" aria-hidden="true"><span data-shot-count>00</span><small>/14</small></div>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#vs" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- VIDEO (shown only when media/hero.mp4 exists) -->
+  <section class="video-sec" id="video" hidden>
+    <div class="wrap">
+      <div class="video-frame reveal">
+        <video id="heroVideo" playsinline muted loop preload="none" poster="media/kit-duo.jpg"></video>
+        <button class="video-frame__sound" type="button" aria-pressed="false" aria-label="Turn sound on">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H3v6h3l5 4z"/><path d="M16 9l5 6M21 9l-5 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- OLD vs TIRA -->
+  <section class="vs" id="vs">
+    <div class="wrap">
+      <h2 class="h2 reveal">Stop reloading.</h2>
+      <div class="vs__grid">
+        <article class="vs__card vs__card--old reveal">
+          <div class="vs__media"><img src="media/old-slingshot.jpg" alt="Old wooden slingshot" loading="lazy" width="667" height="1000"></div>
+          <div class="vs__body">
+            <span class="tag">OLD WAY</span>
+            <div class="vs__num"><b data-count-to="1">0</b><small>shot</small></div>
+            <p>then dig for the next ball</p>
+          </div>
+        </article>
+        <article class="vs__card vs__card--new reveal">
+          <div class="vs__media vs__media--product"><img src="media/tira-body.png" alt="TIRA auto-reload slingshot" loading="lazy" width="405" height="966"></div>
+          <div class="vs__body">
+            <span class="tag tag--accent">TIRA</span>
+            <div class="vs__num"><b data-count-to="14">0</b><small>shots</small></div>
+            <p>one load, no stopping</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT FIRES -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <h2 class="h2 reveal">How it fires</h2>
+      <div class="tube reveal" aria-hidden="true">
+        <div class="tube__body"><div class="tube__balls" data-tube></div></div>
+        <div class="tube__out" data-tube-out></div>
+        <div class="tube__count"><b data-tube-count>15</b><small>loaded</small></div>
+      </div>
+      <ol class="steps">
+        <li class="step reveal" data-step="0">
+          <span class="step__icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="18" y="4" width="12" height="40" rx="6"/><circle cx="24" cy="12" r="2.6" class="fill"/><circle cx="24" cy="20" r="2.6" class="fill"/><circle cx="24" cy="28" r="2.6" class="fill"/><circle cx="24" cy="36" r="2.6" class="fill"/></svg></span>
+          <b>LOAD</b><span>15 balls in</span>
+        </li>
+        <li class="step reveal" data-step="1">
+          <span class="step__icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 10l14 16 14-16M24 26v16"/><path d="M30 34h12M38 30l4 4-4 4" class="accent"/></svg></span>
+          <b>PULL</b><span>Aim. Release.</span>
+        </li>
+        <li class="step reveal" data-step="2">
+          <span class="step__icon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M38 20a14 14 0 1 0 0 8"/><path d="M40 12v8h-8"/></svg></span>
+          <b>REPEAT</b><span>Spring loads the next</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- KITS -->
+  <section class="kits" id="kits">
+    <div class="wrap">
+      <div class="kits__head">
+        <h2 class="h2 reveal">Pick your kit</h2>
+        <p class="muted reveal">Free shipping on every kit.</p>
+      </div>
+      <div class="kits__grid" role="radiogroup" aria-label="Kit" data-kits></div>
+      <div class="kits__cta reveal">
+        <button class="btn btn--lg btn--block btn--shine" type="button" data-open-checkout>
+          Order <span data-sel-name>DUO</span> · <span data-sel-price>₱1,699</span>
+        </button>
+        <ul class="trust">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Pay on arrival</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg>Damaged? Replaced</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Real person on chat</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMMO BAND -->
+  <section class="band" aria-label="Steel balls included">
+    <div class="band__img" aria-hidden="true"><img src="media/steel-balls-2.jpg" alt="" loading="lazy" width="1200" height="800"></div>
+    <div class="band__copy wrap">
+      <p class="eyebrow reveal">AMMO INCLUDED</p>
+      <p class="band__big reveal"><span data-count-to="300">0</span><small>steel balls</small></p>
+      <p class="muted reveal">in the PRO kit. 100 in SOLO. 200 in DUO.</p>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="ship" id="ship">
+    <div class="wrap">
+      <h2 class="h2 reveal">To your door</h2>
+      <ol class="timeline reveal" data-timeline>
+        <li><span class="timeline__dot"></span><b>Order</b><small>TODAY</small></li>
+        <li><span class="timeline__dot"></span><b>Shipped</b><small>1–2 DAYS</small></li>
+        <li><span class="timeline__dot"></span><b>At your door</b><small>5–10 DAYS</small></li>
+      </ol>
+      <div class="pay reveal">
+        <span>COD</span><span>GCash</span><span>Maya</span><span>Card</span>
+      </div>
+      <p class="muted reveal">Luzon · Visayas · Mindanao</p>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="safety">
+    <div class="wrap safety__grid">
+      <div class="safety__item reveal"><span class="safety__icon safety__icon--txt">18+</span><span>Adults only</span></div>
+      <div class="safety__item reveal"><span class="safety__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h20v3a4 4 0 0 1-4 4h-1a3 3 0 0 1-3-2h-4a3 3 0 0 1-3 2H6a4 4 0 0 1-4-4z"/></svg></span><span>Eye protection on</span></div>
+      <div class="safety__item reveal"><span class="safety__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" class="fill"/></svg></span><span>Targets only. Never people or animals.</span></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2 class="h2 reveal">Quick answers</h2>
+      <div class="faq__list">
+        <details class="reveal" open><summary>When does it arrive?</summary><p>Ships in 1–2 days. Metro Manila about 5 days, provinces up to 10.</p></details>
+        <details class="reveal"><summary>Can I pay when it arrives?</summary><p>Yes. Cash on delivery. GCash, Maya and card also work.</p></details>
+        <details class="reveal"><summary>What are the red tubes?</summary><p>Reload tubes. Fill them before you go, then top up the magazine in seconds.</p></details>
+        <details class="reveal"><summary>Arrived damaged?</summary><p>Send an unboxing video within 48 hours. We send a replacement.</p></details>
+        <details class="reveal"><summary>Do bands wear out?</summary><p>Yes, like any slingshot. DUO and PRO include spares.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final">
+    <div class="wrap final__inner reveal">
+      <img src="media/tira-body.png" alt="" aria-hidden="true" loading="lazy" width="405" height="966">
+      <div>
+        <h2 class="h2">10 units. That's it.</h2>
+        <p class="muted">No restock date for Batch 01.</p>
+        <button class="btn btn--lg btn--shine" type="button" data-open-checkout>Order now · COD</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <span class="logo"><svg width="22" height="22" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M9 4l7 12 7-12" stroke="var(--accent)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 16v12" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg><span>TIRA</span></span>
+    <nav class="foot__links" aria-label="Footer">
+      <a href="#faq">Returns</a><a href="#faq">Shipping</a><a href="#" data-chat>Messenger</a>
+    </nav>
+    <small class="muted">Ships nationwide · Philippines · 18+ only</small>
+    <small class="credits">Photos: Random Thinking, malwina nogaj on Unsplash.</small>
+  </div>
+</footer>
+
+<!-- Sticky buy bar -->
+<div class="buybar" data-buybar aria-hidden="true">
+  <div class="buybar__info">
+    <img src="media/kit-duo.jpg" alt="" data-sel-img width="44" height="44">
+    <div><small><span data-sel-name>DUO</span> KIT</small><b data-sel-price>₱1,699</b></div>
+  </div>
+  <button class="btn" type="button" data-open-checkout tabindex="-1">Order · COD</button>
+</div>
+
+<!-- Checkout sheet -->
+<dialog class="sheet" id="checkout" aria-labelledby="sheetTitle">
+  <div class="sheet__panel">
+    <div class="sheet__grab" aria-hidden="true"></div>
+    <header class="sheet__head">
+      <h2 id="sheetTitle">Checkout</h2>
+      <button class="icon-btn" type="button" data-close-checkout aria-label="Close">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </header>
+
+    <form class="sheet__form" id="orderForm" novalidate>
+      <fieldset class="minikits" data-minikits>
+        <legend class="label">KIT</legend>
+      </fieldset>
+
+      <fieldset class="fields">
+        <legend class="label">DELIVER TO</legend>
+        <div class="field">
+          <label for="f-mobile">Mobile</label>
+          <div class="field__group"><span>+63</span><input id="f-mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="9XX XXX XXXX" maxlength="12" required></div>
+          <small class="field__err">Enter a 10-digit number starting with 9</small>
+        </div>
+        <div class="field">
+          <label for="f-name">Full name</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Juan Dela Cruz" required>
+          <small class="field__err">Enter your name</small>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="f-province">Province</label>
+            <input id="f-province" name="province" list="provinces" autocomplete="address-level1" placeholder="Metro Manila" required>
+            <small class="field__err">Required</small>
+          </div>
+          <div class="field">
+            <label for="f-city">City / Town</label>
+            <input id="f-city" name="city" autocomplete="address-level2" placeholder="Quezon City" required>
+            <small class="field__err">Required</small>
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-address">Barangay · Street · House no.</label>
+          <input id="f-address" name="address" autocomplete="street-address" placeholder="Brgy. San Roque, 12 Mabini St." required>
+          <small class="field__err">Required</small>
+        </div>
+        <div class="field">
+          <label for="f-landmark">Landmark <span class="muted">(optional)</span></label>
+          <input id="f-landmark" name="landmark" placeholder="Near the chapel">
+        </div>
+        <datalist id="provinces"></datalist>
+      </fieldset>
+
+      <fieldset class="paygrid">
+        <legend class="label">PAY WITH</legend>
+        <label class="payopt"><input type="radio" name="payment" value="COD" checked><span><b>Cash</b><small>On arrival</small></span></label>
+        <label class="payopt"><input type="radio" name="payment" value="GCash"><span><b>GCash</b><small>We send QR</small></span></label>
+        <label class="payopt"><input type="radio" name="payment" value="Maya"><span><b>Maya</b><small>We send QR</small></span></label>
+        <label class="payopt"><input type="radio" name="payment" value="Card"><span><b>Card</b><small>Payment link</small></span></label>
+      </fieldset>
+
+      <div class="totals">
+        <div><span class="muted" data-sum-name>DUO kit</span><span data-sum-price>₱1,699</span></div>
+        <div><span class="muted">Shipping</span><span class="accent">FREE</span></div>
+        <div class="totals__grand"><b>Total</b><b data-sum-total>₱1,699</b></div>
+      </div>
+
+      <label class="agree"><input type="checkbox" name="adult" required> <span>I'm 18+ and will use it on targets only.</span></label>
+      <small class="field__err field__err--agree">Please confirm</small>
+
+      <button class="btn btn--lg btn--block" type="submit" data-submit>Place order · <span data-sum-total>₱1,699</span></button>
+      <p class="muted small center">No payment now for COD. We confirm by text.</p>
+    </form>
+
+    <div class="done" hidden>
+      <div class="done__check"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h2>Locked in.</h2>
+      <p class="mono muted" data-done-ref>ORDER #TR-0000</p>
+      <ol class="timeline timeline--done is-in">
+        <li class="is-on"><span class="timeline__dot"></span><b>Ordered</b><small>NOW</small></li>
+        <li><span class="timeline__dot"></span><b>Shipped</b><small>1–2 DAYS</small></li>
+        <li><span class="timeline__dot"></span><b>Delivered</b><small>5–10 DAYS</small></li>
+      </ol>
+      <p class="muted">We'll text you the tracking number.</p>
+      <a class="btn btn--block" href="#" data-chat-order>Message us your order</a>
+      <button class="btn btn--ghost btn--block" type="button" data-close-checkout>Back to store</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
